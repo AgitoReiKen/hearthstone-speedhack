@@ -1,6 +1,6 @@
 # HSFast: TimeScale Control Plugin for Hearthstone
 
-**HSFast** is a simple BepInEx plugin that allows you to control the TimeScale value in Hearthstone. 
+**HSFast** is a simple BepInEx mod that allows you to control the TimeScale value in Hearthstone. 
 
 ## Installation
 
